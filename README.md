@@ -1,4 +1,4 @@
-Morphs NetPulse (v1.23) — Client-Side Network Speed, Privacy & Diagnostic Radar
+<img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/5d9b0ca6-8061-4a92-a0e5-0a8de806cfc6" />
 
 Morphs NetPulse is a lightweight, 100% client-side network benchmarking, privacy
 auditing, and subnet engineering toolkit built for Android WebViews, mobile
