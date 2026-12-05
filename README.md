@@ -1,4 +1,4 @@
-<img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/5d9b0ca6-8061-4a92-a0e5-0a8de806cfc6" />
+<img width="896" height="359" alt="image" src="https://github.com/user-attachments/assets/a1492885-d516-4851-bb80-7986f93bf130" />
 
 Morphs NetPulse is a lightweight, 100% client-side network benchmarking, privacy
 auditing, and subnet engineering toolkit built for Android WebViews, mobile
